@@ -1,0 +1,13 @@
+<!--
+  🟢 4 · NOMBRE EN INGLÉS
+  QUÉ FALLA: en un móvil en inglés, la app se sigue llamando «Linterna».
+  LA REGLA:  la carpeta values-en guarda los textos en inglés. El nombre
+             es lo primero que se ve en la ficha de la tienda.
+
+  ✅ SOLUCIÓN · cambia la línea de string por esta:
+
+    <string name="app_name">Flashlight</string>
+-->
+<resources>
+    <string name="app_name">Linterna</string>
+</resources>

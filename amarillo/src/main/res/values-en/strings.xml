@@ -1,0 +1,9 @@
+<!--
+  🟡 4 · NOMBRE EN INGLÉS
+  PASOS:
+    1. No toques name="app_name": es la clave, igual en todos los idiomas.
+    2. Cambia solo el texto que hay entre > y < por el nombre en inglés.
+-->
+<resources>
+    <string name="app_name">Calculadora</string>
+</resources>
